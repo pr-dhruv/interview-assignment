@@ -1,0 +1,5 @@
+.idea
+.codesight
+*.pem
+.DS_Store
+.venv
